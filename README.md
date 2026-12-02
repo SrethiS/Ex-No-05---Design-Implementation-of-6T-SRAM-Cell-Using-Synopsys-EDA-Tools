@@ -61,7 +61,7 @@ The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell 
 
 #### 1. Transient Analysis Output:
 
-<img width="1600" height="738" alt="VLSI EXP 5 OP" src="https://github.com/user-attachments/assets/7d8f7db5-a262-43ea-9557-2890d451247f" />
+<img width="1600" height="738" alt="image" src="https://github.com/user-attachments/assets/37d99b87-139e-4296-851c-5b98f17d0416" />
 
 
 ## Results:
